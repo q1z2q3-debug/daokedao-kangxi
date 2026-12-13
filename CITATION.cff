@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: 润泽说 道可道之康熙字典
+message: 若引用本编，请注明作者与站点。
+authors:
+  - family-names: 乔
+    given-names: 忠
+    alias: 润泽
+    affiliation: 润泽说 道可道
+year: 2026
+url: https://q1z2q3-debug.github.io/daokedao-kangxi/
+license: CC-BY-NC-SA-4.0
+version: 0.1.1
